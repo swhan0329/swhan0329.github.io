@@ -3058,3 +3058,7 @@ img {
         align-items: center;
     }
 }
+
+/* Compact profile writing links. */
+.cerebras-writing-links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.cerebras-writing-links a { border: 1px solid currentColor; border-radius: 999px; padding: .5rem .85rem; font-size: .85rem; text-decoration: none; }

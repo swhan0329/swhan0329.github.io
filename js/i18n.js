@@ -1,6 +1,15 @@
 // i18n translations
 const translations = {
     en: {
+        "ambassador.codexTitle": "Codex Ambassador · South Korea Lead",
+        "ecosystem.cerebras.linkedin": "From chips to apps · LinkedIn / KO",
+        "ecosystem.cerebras.linkedin2": "Cerebras + GPU · LinkedIn / KO",
+        "ecosystem.cerebras.x": "Understanding Cerebras · X / EN",
+        "teachers.desc.compact": "A practical ChatGPT guide for lesson logs, worksheets, and lesson plans.",
+        "arrow.desc.compact": "An essay and workbook for rethinking work and career on your own terms.",
+        "ebook.desc.compact": "Delegate work with Chat, Work, and Codex, then verify the results.",
+        "pangyo.desc.compact": "A plain-language IT, software, and startup glossary for non-developers.",
+
         'nav.about': 'About',
         'nav.portfolio': 'Portfolio',
         'nav.more': 'More',
@@ -16,7 +25,7 @@ const translations = {
 
         // Site
         'site.name': 'Seowoo Han',
-        'meta.title': 'Seowoo Han | Applied AI Engineer · AX Educator · Codex & Cerebras Ambassador',
+        'meta.title': 'Seowoo Han | Applied AI Engineer · AX Educator · Codex South Korea Lead & Cerebras Ambassador',
         'meta.description': 'Portfolio of Seowoo Han: applied AI and computer-vision products, AX education, OpenAI Codex and Cerebras Ambassador work, projects, writing, press, and talks.',
 
         // Hero
@@ -24,7 +33,7 @@ const translations = {
         'hero.greeting': "Hello, I'm",
         'hero.title': 'Applied AI Engineer · AX Educator · Developer Experience',
         'hero.education': 'Ph.D. Candidate, Korea University CS | CMU AI Program (Full Scholarship by IITP, Korea)',
-        'hero.description': 'I connect applied AI and computer vision to real products and operations. I am an OpenAI Codex Ambassador and a Cerebras Ambassador. Through AX education, I design workflows people can test, review, and reuse in their own work.',
+        'hero.description': 'I connect applied AI and computer vision to real products and operations. I serve as the Codex Ambassador South Korea Lead and a Cerebras Ambassador. Through AX education, I design workflows people can test, review, and reuse in their own work.',
         'hero.cta': 'Get in Touch',
         'hero.projects': 'View Projects',
         'hero.codexWork': 'View Codex Work',
@@ -229,8 +238,8 @@ const translations = {
 
         // Codex & Developer Experience
         'ecosystem.title': 'Ambassadors & Developer Experience',
-        'ecosystem.cerebras.desc': 'Joined the Cerebras Ambassador program in October 2026.',
-        'ecosystem.ambassador.desc': 'Helping Korean developers connect Codex to real product work through practical guides, demos, workshops, and feedback loops.',
+        'ecosystem.cerebras.desc': 'A Cerebras Ambassador since October 2026, explaining AI inference in Korean on LinkedIn and in English on X.',
+        'ecosystem.ambassador.desc': 'South Korea Lead since November 11, 2026, connecting local ambassadors and supporting practical guides, workshops, and developer education.',
         'ecosystem.vlog.kicker': 'Field notes · Personal vlog',
         'ecosystem.vlog.title': 'A day at OpenAI DevDay 2026',
         'ecosystem.vlog.desc': 'From the ride to the venue to the talks and conversations along the way. A personal vlog of what I saw and experienced at DevDay.',
@@ -345,7 +354,7 @@ const translations = {
         'ebook.all': 'View all e-books',
         'ebook.note': "The ChatGPT App guide costs ₩9,900 and includes future revisions. Its September 2026 edition remains free.",
         'ebook.home.title': 'E-books',
-        'ebook.home.desc': 'My e-books include a free ChatGPT guide for teachers, an AI-era career essay, a practical Codex guide, and an IT glossary.',
+        'ebook.home.desc': 'Practical reading for AI workflows, work, and career reflection.',
         'ebook.home.codex.point1': "Delegate email, documents, and research with Chat, Work, and Codex",
         'ebook.home.codex.point2': "Review outputs and reuse workflows with Skills and scheduling",
         'ebook.home.codex.point3': "Buy once and receive future revisions at no extra cost",
@@ -353,7 +362,7 @@ const translations = {
         'ebook.related.pangyo.desc': '240 IT, software, and startup terms to skim before vibe coding with AI',
         'ebooks.label': 'Library',
         'ebooks.title': 'E-books',
-        'ebooks.desc': 'My e-books include a free ChatGPT guide for teachers, an AI-era career essay, a practical Codex guide, and an IT glossary.',
+        'ebooks.desc': 'Practical reading for AI workflows, work, and career reflection.',
         'teachers.label': 'Free e-book for teachers',
         'teachers.price': 'Free · ₩0',
         'teachers.title': 'ChatGPT App Guide for Teachers',
@@ -429,7 +438,7 @@ const translations = {
         'partner.codeit': 'Codeit',
 
         // Ambassador
-        'ambassador.codex': 'Codex Ambassador',
+        'ambassador.codex': 'Codex · South Korea Lead',
         'ambassador.cerebras': 'Cerebras Ambassador',
         'ambassador.codexPi': 'Codex × Pi · Inaugural Cohort',
 
@@ -437,6 +446,15 @@ const translations = {
         'footer.rights': 'All rights reserved.'
     },
     ko: {
+        "ambassador.codexTitle": "Codex Ambassador · South Korea Lead",
+        "ecosystem.cerebras.linkedin": "AI 칩에서 앱까지 · LinkedIn / KO",
+        "ecosystem.cerebras.linkedin2": "세레브라스와 GPU · LinkedIn / KO",
+        "ecosystem.cerebras.x": "Understanding Cerebras · X / EN",
+        "teachers.desc.compact": "수업일지부터 활동지·수업안까지 만드는 교사용 ChatGPT 가이드.",
+        "arrow.desc.compact": "AI 시대, 내 기준으로 일과 커리어를 돌아보는 에세이와 워크북.",
+        "ebook.desc.compact": "Chat·Work·Codex로 업무를 맡기고 결과를 검증하는 실전 가이드.",
+        "pangyo.desc.compact": "비개발자와 사무직을 위한 IT·개발·스타트업 용어집.",
+
         // Navigation
         'nav.about': '소개',
         'nav.portfolio': '포트폴리오',
@@ -453,7 +471,7 @@ const translations = {
 
         // Site
         'site.name': '한서우',
-        'meta.title': '한서우 (Seowoo Han) | Applied AI Engineer · AX 교육자 · Codex & Cerebras Ambassador',
+        'meta.title': '한서우 (Seowoo Han) | Applied AI Engineer · AX 교육자 · Codex South Korea Lead & Cerebras Ambassador',
         'meta.description': 'Applied AI 엔지니어 한서우의 포트폴리오입니다. 컴퓨터 비전·OCR 제품, AX 교육, OpenAI Codex·Cerebras Ambassador 활동, 프로젝트·글·기사·발표 영상을 기록합니다.',
 
         // Hero
@@ -461,7 +479,7 @@ const translations = {
         'hero.greeting': '안녕하세요, ',
         'hero.title': 'Applied AI Engineer · AX 교육자 · Developer Experience',
         'hero.education': '고려대학교 컴퓨터학과 박사 수료 · <a href="https://www.donga.com/news/Society/article/all/20190820/97026745/1" class="edu-link" target="_blank" rel="noopener">CMU AI 프로그램 (전액 장학, IITP 지원)</a>',
-        'hero.description': 'Applied AI와 컴퓨터 비전을 실제 제품과 운영에 연결합니다. OpenAI Codex와 Cerebras 앰버서더로 활동하고 있습니다. AX 교육을 통해 사람들이 AI를 자기 업무에서 검증하고 다시 사용할 수 있는 워크플로우를 만듭니다.',
+        'hero.description': 'Applied AI와 컴퓨터 비전을 실제 제품과 운영에 연결합니다. Codex Ambassador 한국 지역 리드와 Cerebras 앰버서더로 활동하고 있습니다. AX 교육을 통해 사람들이 AI를 자기 업무에서 검증하고 다시 사용할 수 있는 워크플로우를 만듭니다.',
         'hero.cta': '연락하기',
         'hero.projects': '프로젝트 보기',
         'hero.codexWork': 'Codex 작업 보기',
@@ -665,8 +683,8 @@ const translations = {
 
         // Codex & Developer Experience
         'ecosystem.title': '앰버서더 & 개발자 경험',
-        'ecosystem.cerebras.desc': '2026년 10월, Cerebras 앰버서더로 합류했습니다.',
-        'ecosystem.ambassador.desc': '실전 가이드, 데모, 워크숍, 피드백 루프를 통해 한국 개발자들이 Codex를 제품 개발에 연결하도록 돕습니다.',
+        'ecosystem.cerebras.desc': '2026년 10월부터 Cerebras 앰버서더로 활동하며, AI 추론 기술을 LinkedIn에서는 한국어로, X에서는 영어로 소개합니다.',
+        'ecosystem.ambassador.desc': '2026년 11월 11일부터 한국 지역 리드로 활동하며, 앰버서더 간 연결과 실전 가이드·워크숍·개발자 교육을 돕습니다.',
         'ecosystem.vlog.kicker': '현장 기록 · 개인 브이로그',
         'ecosystem.vlog.title': 'OpenAI DevDay 2026에서 보낸 하루',
         'ecosystem.vlog.desc': '행사장으로 향하는 길부터 발표, 사람들과 나눈 이야기까지. DevDay에서 직접 보고 느낀 하루를 브이로그로 담았습니다.',
@@ -781,7 +799,7 @@ const translations = {
         'ebook.all': '전체 e-book 보기',
         'ebook.note': "ChatGPT App 가이드는 9,900원에 구매하면 이후 개정판도 계속 제공됩니다. 2026년 9월 버전은 무료로 볼 수 있습니다.",
         'ebook.home.title': 'E-books',
-        'ebook.home.desc': '선생님을 위한 무료 ChatGPT 활용 가이드부터 AI 시대 커리어 에세이, Codex 실전 가이드와 IT 용어집까지, 직접 만든 전자책을 모았습니다.',
+        'ebook.home.desc': 'AI 활용, 일과 커리어를 위한 짧고 실용적인 읽을거리.',
         'ebook.home.codex.point1': "Chat·Work·Codex에 메일·문서·리서치 맡기기",
         'ebook.home.codex.point2': "결과 검증부터 스킬·예약으로 반복 업무 이어가기",
         'ebook.home.codex.point3': "한 번 구매하면 이후 개정판도 추가 비용 없이 제공",
@@ -789,7 +807,7 @@ const translations = {
         'ebook.related.pangyo.desc': 'AI 바이브코딩 협업 전에 보는 IT · 개발 · 스타트업 용어 240',
         'ebooks.label': '자료실',
         'ebooks.title': 'E-books',
-        'ebooks.desc': '선생님을 위한 무료 ChatGPT 활용 가이드부터 AI 시대 커리어 에세이, Codex 실전 가이드와 IT 용어집까지, 직접 만든 전자책을 모았습니다.',
+        'ebooks.desc': 'AI 활용, 일과 커리어를 위한 짧고 실용적인 읽을거리.',
         'teachers.label': '선생님을 위한 무료 전자책',
         'teachers.price': '0원 무료',
         'teachers.title': '학교 선생님들을 위한 ChatGPT 앱 활용법',
@@ -865,7 +883,7 @@ const translations = {
         'partner.codeit': '코드잇',
 
         // Ambassador
-        'ambassador.codex': 'Codex Ambassador',
+        'ambassador.codex': 'Codex · South Korea Lead',
         'ambassador.cerebras': 'Cerebras Ambassador',
         'ambassador.codexPi': 'Codex × Pi 1기 선정',
 
